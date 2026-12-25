@@ -1,0 +1,19 @@
+Sample Store A stock report (fictional data)
+1. Notebook (Stationery): 35 units
+2. Pencil (Stationery): 120 units
+3. Eraser (Stationery): 8 units
+4. Water bottle (Kitchen): 14 units
+5. Lunch box (Kitchen): 6 units
+6. Desk lamp (Electronics): 9 units
+7. USB cable (Electronics): 22 units
+8. Phone stand (Electronics): 17 units
+
+Category totals (A-Z):
+Electronics: 48 units
+Kitchen: 20 units
+Stationery: 163 units
+
+Restock alerts (fewer than 10 units):
+RESTOCK: Eraser has only 8 units
+RESTOCK: Lunch box has only 6 units
+RESTOCK: Desk lamp has only 9 units
